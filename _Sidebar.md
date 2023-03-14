@@ -2,8 +2,8 @@
 
 # Introduction
 
-* [Home](https://github.com/Sv3ks/HyperCurrencies/wiki)
+* **[Home](https://github.com/Sv3ks/HyperCurrencies/wiki)**
 
 # For developers
 
-* [Setup](https://github.com/Sv3ks/HyperCurrencies/wiki/HyperCurrencies-Setup)
+* **[Setup](https://github.com/Sv3ks/HyperCurrencies/wiki/HyperCurrencies-Setup)**
