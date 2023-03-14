@@ -22,7 +22,7 @@ When that's settled, go to your pom.xml and add the dependency, allowing you to 
 	    <version>VERSION HERE</version>
 	</dependency>
 ```
-### Gradle
+#### Gradle
 ```gradle
 	repositories {
 		maven { url 'https://jitpack.io' }
