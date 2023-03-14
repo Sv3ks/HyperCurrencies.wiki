@@ -1,9 +1,9 @@
 [<img src="https://i.ibb.co/Kjt4SJJ/hyper.png" width="100%">](https://www.spigotmc.org/resources/hypercurrencies.108601/)
 
-**Introduction**
+# Introduction
 
 * [Home](https://github.com/Sv3ks/HyperCurrencies/wiki)
 
-**For developers**
+# For developers
 
 * [Setup](https://github.com/Sv3ks/HyperCurrencies/wiki/HyperCurrencies-Setup)
