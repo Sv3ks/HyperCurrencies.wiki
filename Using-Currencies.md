@@ -19,4 +19,4 @@ Bukkit.getServer().broadcastMessage(currenct.getBalance(playerUUID).toString());
 
 To delete a currency, use `Currency#delete`. The method is non-static, so don't worry about deleting an non-existing currency. You can also change the min, max & starting balance of a currency by using `Currency#set<property>`. To set a provider, you need access to the specific provider's class, which must be extending the `CurrencyProvider` class. To read more about providers, [visit this page](https://github.com/Sv3ks/HyperCurrencies/wiki/Adding-CurrencyProviders).
 
-> Note that from version 1.0 all the static methods, as well as the non-static Currency#hasBalance deprecated.
+> Note that from commit `35542f5` (v1.0) all the static methods, as well as the non-static `Currency#hasBalance` deprecated.
