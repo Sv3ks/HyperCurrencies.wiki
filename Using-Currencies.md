@@ -1,28 +1,18 @@
-If you want to use HyperCurrencies to *get* currencies, you'll only have to know a couple java methods.
+On this page, you can find documentation about managing currencies.
+To get a currency, use the `Currency` class. The currency class contains methods to get & set players' balance, as well as methods to change currency properties.
 
-The Currency class consists of static methods and non-static methods. They all do the same, though the non-static methods do not require you to type in the name of the currency, which you need to do with the static ones. On this page, we'll be using the non-static methods.
+You can make a currency variable, or just use the constructor when managing currencies. I recommend making a currency variable when you want to use a currency method two or more times, and directly using the constructor if you just need to do a single thing with a currency.
 
-Let's start by creating a currency.
+> When using the constructor, if the given currency does not exist, it will be made.
 
-```java
-Currency myCustomCurrency = new Currency("myCustomCurrency");
-```
-
-If you want to use the static functions, you can use `createCurrency(String name)`, but since we're going to manage them it'll be easier just to do this. HyperCurrencies will automatically create the currency for us, since the currency we're entering is not existing yet.
-
-> In v1.0-pre you can't manage currency options yet. This will be added in v1.0.
-
-When the currency is created, you can set, give, remove and get a player's balance.
+To add, remove and set balance, use `<currency>.<changeType>Balance(UUID player, double amount)`.
+Getting a player's balance is almost the same, with the method being `<currency>.getBalance(UUID player)`. Here's an example:
 
 ```java
-Currency myCustomCurrency = new Currency("myCustomCurrency");
+Currency currency = new Currency("currencyName");
 
-myCustomCurrency.addBalance(playerUuid,1.25);
-myCustomCurrency.removeBalance(playerUuid,7.19);
-myCustomCurrency.setBalance(playerUuid,100);
-Bukkit.getServer().broadcastMessage(myCustomCurrency.getBalance(playerUuid));
+currency.setBalance(playerUUID, 10.76);
+Bukkit.getServer().broadcastMessage(currenct.getBalance(playerUUID).toString());
 ```
 
-The methods will return true if the action succeed, and false if an error occurred (most likely if the balance wasn't found).
-
-If you want to see the Currency class, you can see the code by [clicking here](https://github.com/Sv3ks/HyperCurrencies/blob/main/src/main/java/me/sv3ks/hypercurrencies/currencies/Currency.java).
+> Note that from version 1.0 all the static methods, as well as the non-static Currency#hasBalance deprecated.
