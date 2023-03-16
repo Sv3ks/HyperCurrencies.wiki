@@ -8,3 +8,4 @@
 
 * **[Setup](https://github.com/Sv3ks/HyperCurrencies/wiki/HyperCurrencies-Setup)**
 * **[Using Currencies](https://github.com/Sv3ks/HyperCurrencies/wiki/Using-Currencies)**
+* **[Adding CurrencyProviders](https://github.com/Sv3ks/HyperCurrencies/wiki/Adding-CurrencyProviders)**
